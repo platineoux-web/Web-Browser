@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Web Browser</title>
+</head>
+<body>
+  <h1> Landon's Browser</h1>
+  <input id="url" type="text" placeholder="https://example.com" onkeydown="if(event.key==='Enter')Site();">
+  <button onclick="Site();"> Go! </button>
+  <iframe id="browse" width="100%" height="250px"> </iframe>
+  <script>
+  function Site(){
+    let link = document.getElementById("url").value;
+    document.getElementById("browse").src = link;
+  }
+  </script>
+</body>
+</html>
