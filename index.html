@@ -18,7 +18,7 @@
   let link = document.getElementById("url").value.trim();
 
   if (!link.includes(".")) {
-    link = "[https://www.google.com/search?q=](<https://www.bing.com/search?q=>)" + encodeURIComponent(link);
+    link = "[https://www.bing.com/search?q=](<https://www.bing.com/search?q=>)" + encodeURIComponent(link);
   } 
   if (!link.startsWith("http://") && !link.startsWith("https://")) {
     link = "https://" + link;
