@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Web Browser</title>
+  <title>Web Proxy</title>
   <style>
   body {
     text-align: center;
@@ -9,7 +9,7 @@
   </style>
 </head>
 <body>
-  <h1> Landon's Browser</h1>
+  <h1> Landon's Proxy</h1>
   <input id="url" type="text" placeholder="https://ubghyper.github.io" onkeydown="if(event.key==='Enter')Site();">
   <button onclick="Site();"> Go! </button>
   <iframe id="browse" width="800" height="600px"> </iframe>
@@ -18,7 +18,7 @@
   let link = document.getElementById("url").value.trim();
 
   if (!link.includes(".")) {
-    link = "[https://www.bing.com/search?q=](<https://www.bing.com/search?q=>)" + encodeURIComponent(link);
+    link = "[https://www.google.com/search?q=](<https://www.bing.com/search?q=>)" + encodeURIComponent(link);
   } 
   if (!link.startsWith("http://") && !link.startsWith("https://")) {
     link = "https://" + link;
